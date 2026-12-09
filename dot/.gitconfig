@@ -31,7 +31,7 @@
 
 [credential "https://git-codecommit.ap-northeast-1.amazonaws.com"]
   helper =
-  helper = !aws-vault exec yoshitomo-tokoi@digitalio -- aws codecommit credential-helper $@
+  helper = !aws-vault --biometrics exec yoshitomo-tokoi@digitalio -- aws codecommit credential-helper $@
   # helper = !aws-vault exec digitalio-mc-admin -- aws codecommit credential-helper $@
   UseHttpPath = true
 

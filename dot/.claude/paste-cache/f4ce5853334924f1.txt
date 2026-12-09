@@ -1,0 +1,200 @@
+2026-11-10 07:23:01 UTC | SYS-PROBE | INFO | (pkg/security/module/cws.go:249 in onAPIConnectionEstablished) | api client connected, starts sending events
+2026-11-10 07:23:01 UTC | SYS-PROBE | INFO | (pkg/security/telemetry/containers_running_telemetry_linux.go:43 in Run) | started collecting Runtime Security Agent telemetry
+2026-11-10 07:23:02 UTC | SYS-PROBE | INFO | (comp/core/agenttelemetry/impl/agenttelemetry.go:638 in run) | Starting agent telemetry run
+2026-11-10 07:23:04 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:container_image | Running check...
+2026-11-10 07:23:04 UTC | CORE | INFO | (pkg/collector/corechecks/containerimage/check.go:136 in Run) | Starting long-running check "container_image"
+2026-11-10 07:23:04 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:container_image | Done running check
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `execution_context_cgroup_write` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `imds_host_aws_access_key_ids` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `bpf_override_return_usage` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `bpf_probe_write_user_usage` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `bpf_send_signal_usage` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `bpftrace_unsafe_bpf_prog_load` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `chatroom_request_v2` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `dns_txt_query` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `ebpf_load_from_world_writable_dir` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `icp_canister_dns_lookup` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `ip_check_domain_v2` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `kubernetes_dns_enumeration` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `ld_audit_unusual_library_path` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `libpam_ebpf_hook` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `mining_pool_lookup` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `modified_file_requesting_imds_creds` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `paste_site_v2` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `ptrace_antidebug` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `ptrace_injection` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `rootkit_activation` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `selinux_disable_enforcement` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `sensitive_tracing` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `socks5_proxy_connection` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `socks5_proxy_connection_domain` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `socks5_proxy_connection_ipv6` error: rule compilation error: event type not enabled
+2026-11-10 07:23:05 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `webapp_imds_V1_request` error: rule compilation error: event type not enabled
+2026-11-10 07:23:07 UTC | SYS-PROBE | INFO | (pkg/security/common/account_id.go:38 in queryAccountID) | Cloud provider AWS detected
+2026-11-10 07:23:07 UTC | SYS-PROBE | ERROR | (pkg/security/common/account_id.go:67 in func1) | failed to query account id: could not detect cloud provider account ID: unable to fetch EC2 API to get identity: Get "http://169.254.169.254/latest/dynamic/instance-identity/document/": dial tcp 169.254.169.254:80: connect: invalid argument
+2026-11-10 07:23:08 UTC | SYS-PROBE | INFO | (pkg/security/rconfig/policies.go:93 in Start) | remote-config policies provider started
+2026-11-10 07:23:08 UTC | SYS-PROBE | INFO | (pkg/security/module/cws.go:293 in Start) | runtime security started
+2026-11-10 07:23:08 UTC | SYS-PROBE | INFO | (pkg/security/probe/probe_ebpfless.go:608 in Start) | starting listening for ebpf less events on : localhost:5678
+2026-11-10 07:23:08 UTC | SYS-PROBE | INFO | (pkg/system-probe/api/module/loader.go:111 in Register) | module event_monitor started
+2026-11-10 07:23:11 UTC | CORE | INFO | (pkg/process/runner/runner.go:235 in logCheckDuration) | Finished container check #3 in 307.752274ms
+2026-11-10 07:23:11 UTC | SYS-PROBE | INFO | (pkg/security/rconfig/policies.go:121 in rcDefaultsUpdateCallback) | new policies from remote-config policy provider for default policices
+2026-11-10 07:23:11 UTC | SYS-PROBE | INFO | (pkg/config/remote/client/client.go:495 in pollLoop) | first update successful after 0 attempts
+2026-11-10 07:23:11 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:container_lifecycle | Running check...
+2026-11-10 07:23:11 UTC | CORE | INFO | (pkg/collector/corechecks/containerlifecycle/check.go:97 in Run) | Starting long-running check "container_lifecycle"
+2026-11-10 07:23:11 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:container_lifecycle | Done running check
+2026-11-10 07:23:11 UTC | CORE | INFO | (pkg/collector/python/embed_python.go:21 in InitPython) | Embedding Python 3.13.17 (main, redacted, redacted) [GCC 11.4.0]
+2026-11-10 07:23:12 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:container | Running check...
+2026-11-10 07:23:12 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:container | Done running check
+2026-11-10 07:23:14 UTC | SYS-PROBE | INFO | (pkg/security/rules/engine.go:558 in rcStateCallback) | Connection to remote config established
+2026-11-10 07:23:14 UTC | SYS-PROBE | INFO | (pkg/security/rules/engine.go:370 in ReloadPolicies) | reload policies
+2026-11-10 07:23:14 UTC | SYS-PROBE | INFO | (pkg/security/rules/engine.go:384 in LoadPolicies) | load policies
+2026-11-10 07:23:15 UTC | CORE | INFO | (comp/core/remoteagentregistry/impl/registry.go:234 in RegisterRemoteAgent) | Remote agent 'Security Agent (remoteagent)' (flavor: security_agent, session_id: e727b7d8-9de6-4403-981a-b19a67fe60d8) registered. (exposed services: [datadog.remoteagent.telemetry.v1.TelemetryProvider])
+2026-11-10 07:23:15 UTC | SECURITY | INFO | (comp/core/remoteagent/helper/serverhelper.go:551 in registerWithAgent) | Registered with Remote Agent Registry for config streaming (session_id=e727b7d8-9de6-4403-981a-b19a67fe60d8). Recommended refresh interval: 10 seconds.
+2026-11-10 07:23:15 UTC | CORE | INFO | (comp/core/agenttelemetry/impl/agenttelemetry.go:638 in run) | Starting agent telemetry run
+2026-11-10 07:23:18 UTC | CORE | WARN | (comp/core/remoteagentregistry/impl/services.go:136 in func2) | Failed to collect telemetry metrics from remoteAgent agent-data-plane: rpc error: code = DeadlineExceeded desc = latest balancer error: connection error: desc = "transport: Error while dialing: dial tcp 127.0.0.1:5101: connect: connection refused"
+2026-11-10 07:23:19 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:container_image | Running check...
+2026-11-10 07:23:19 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:container_image | Done running check
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `execution_context_cgroup_write` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `imds_host_aws_access_key_ids` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `bpf_override_return_usage` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `bpf_probe_write_user_usage` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `bpf_send_signal_usage` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `bpftrace_unsafe_bpf_prog_load` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `chatroom_request_v2` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `dns_txt_query` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `ebpf_load_from_world_writable_dir` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `icp_canister_dns_lookup` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `ip_check_domain_v2` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `kubernetes_dns_enumeration` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `ld_audit_unusual_library_path` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `libpam_ebpf_hook` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `mining_pool_lookup` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `modified_file_requesting_imds_creds` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `paste_site_v2` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `ptrace_antidebug` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `ptrace_injection` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `rootkit_activation` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `selinux_disable_enforcement` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `sensitive_tracing` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `socks5_proxy_connection` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `socks5_proxy_connection_domain` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `socks5_proxy_connection_ipv6` error: rule compilation error: event type not enabled
+2026-11-10 07:23:20 UTC | SYS-PROBE | WARN | (pkg/security/rules/engine.go:760 in logLoadingErrors) | error while loading policies: rule `webapp_imds_V1_request` error: rule compilation error: event type not enabled
+2026-11-10 07:23:21 UTC | CORE | INFO | (pkg/process/runner/runner.go:235 in logCheckDuration) | Finished container check #4 in 401.364926ms
+2026-11-10 07:23:25 UTC | SECURITY | INFO | (comp/core/agenttelemetry/impl/agenttelemetry.go:638 in run) | Starting agent telemetry run
+2026-11-10 07:23:26 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:container_lifecycle | Running check...
+2026-11-10 07:23:26 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:container_lifecycle | Done running check
+2026-11-10 07:23:27 UTC | SYS-PROBE | INFO | (comp/core/agenttelemetry/impl/agenttelemetry.go:638 in run) | Starting agent telemetry run
+2026-11-10 07:23:27 UTC | CORE | INFO | (comp/core/remoteagentregistry/impl/registry.go:334 in func1) | Remote agent 'Agent Data Plane' deregistered after being idle for 30s.
+2026-11-10 07:23:27 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:container | Running check...
+2026-11-10 07:23:28 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:container | Done running check
+2026-11-10 07:23:31 UTC | CORE | INFO | (pkg/process/runner/runner.go:237 in logCheckDuration) | Finished container check #5 in 310.944484ms. First 5 check runs finished, next runs will be logged every 20 runs.
+2026-11-10 07:23:34 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:container_image | Running check...
+2026-11-10 07:23:34 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:container_image | Done running check
+2026-11-10 07:23:41 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:container_lifecycle | Running check...
+2026-11-10 07:23:41 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:container_lifecycle | Done running check
+2026-11-10 07:23:42 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:container | Running check...
+2026-11-10 07:23:42 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:container | Done running check
+2026-11-10 07:23:43 UTC | CORE | INFO | (pkg/collector/scheduler/scheduler.go:100 in Enter) | Scheduling check ecs_fargate:565b37361c4dea1e with an interval of 20s
+2026-11-10 07:23:43 UTC | CORE | INFO | (pkg/collector/scheduler/scheduler.go:100 in Enter) | Scheduling check orchestrator_ecs:47dade795a5251bf with an interval of 15s
+2026-11-10 07:23:44 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:ecs_fargate | Running check...
+2026-11-10 07:23:45 UTC | CORE | INFO | (pkg/util/cloudproviders/cloudproviders.go:54 in DetectCloudProvider) | Cloud provider AWS detected
+2026-11-10 07:23:45 UTC | CORE | INFO | (comp/core/agenttelemetry/impl/agenttelemetry.go:638 in run) | Starting agent telemetry run
+2026-11-10 07:23:48 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:orchestrator_ecs | Running check...
+2026-11-10 07:23:49 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:orchestrator_ecs | Done running check
+2026-11-10 07:23:49 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:container_image | Running check...
+2026-11-10 07:23:49 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:container_image | Done running check
+2026-11-10 07:23:52 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:ecs_fargate | Done running check
+2026-11-10 07:23:54 UTC | CORE | INFO | (pkg/collector/scheduler/scheduler.go:100 in Enter) | Scheduling check fluentd:6ce98c75928b4a16 with an interval of 15s
+2026-11-10 07:23:54 UTC | CORE | INFO | (pkg/collector/scheduler/scheduler.go:100 in Enter) | Scheduling check fluentd:3d1ffa78ef9ceded with an interval of 15s
+2026-11-10 07:23:54 UTC | CORE | INFO | (pkg/collector/scheduler/scheduler.go:100 in Enter) | Scheduling check fluentd:3c845d9d42345044 with an interval of 15s
+2026-11-10 07:23:54 UTC | CORE | INFO | (pkg/collector/scheduler/scheduler.go:100 in Enter) | Scheduling check fluentd:4d1edbf661f3d244 with an interval of 15s
+2026-11-10 07:23:54 UTC | CORE | INFO | (pkg/collector/scheduler/scheduler.go:100 in Enter) | Scheduling check fluentd:ee4a223db1fba2fb with an interval of 15s
+2026-11-10 07:23:54 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:fluentd | Running check...
+2026-11-10 07:23:54 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:fluentd | Done running check
+2026-11-10 07:23:55 UTC | SECURITY | INFO | (comp/core/agenttelemetry/impl/agenttelemetry.go:638 in run) | Starting agent telemetry run
+2026-11-10 07:23:55 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:fluentd | Running check...
+2026-11-10 07:23:55 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:fluentd | Done running check
+2026-11-10 07:23:56 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:container_lifecycle | Running check...
+2026-11-10 07:23:56 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:container_lifecycle | Done running check
+2026-11-10 07:23:57 UTC | SYS-PROBE | INFO | (comp/core/agenttelemetry/impl/agenttelemetry.go:638 in run) | Starting agent telemetry run
+2026-11-10 07:23:57 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:container | Running check...
+2026-11-10 07:23:57 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:container | Done running check, next runs will be logged every 500 runs
+2026-11-10 07:24:01 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:fluentd | Running check...
+2026-11-10 07:24:01 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:fluentd | Done running check
+2026-11-10 07:24:02 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:fluentd | Running check...
+2026-11-10 07:24:02 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:fluentd | Done running check
+2026-11-10 07:24:03 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:orchestrator_ecs | Running check...
+2026-11-10 07:24:03 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:orchestrator_ecs | Done running check
+2026-11-10 07:24:04 UTC | SYS-PROBE | INFO | (pkg/security/probe/probe_ebpfless.go:101 in handleClientMsg) | tracing started for container ID ["****************************075c"-0527074092] with entrypoint ["/docker-entrypoint.sh"]
+2026-11-10 07:24:04 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:ecs_fargate | Running check...
+2026-11-10 07:24:04 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:ecs_fargate | Done running check
+2026-11-10 07:24:04 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:40 in CheckStarted) | check:container_image | Running check...
+2026-11-10 07:24:04 UTC | CORE | INFO | (pkg/collector/worker/check_logger.go:59 in CheckFinished) | check:container_image | Done running check, next runs will be logged every 500 runs
+2026-11-10 07:24:05 UTC | SYS-PROBE | WARN | (pkg/security/probe/probe_ebpfless.go:530 in func1) | connection closed by client: 127.0.0.1:45724
+2026-11-10 07:24:05 UTC | SYS-PROBE | INFO | (pkg/security/probe/probe_ebpfless.go:599 in func2) | tracing stopped for container ID ["****************************075c"-0527074092]
+2026-11-10 07:24:05 UTC | CORE | ERROR | (pkg/collector/scheduler.go:263 in getChecks) | Unable to load a check from instance of config 'php_opcache': Core Check Loader: Check php_opcache not found in Catalog; Python Check Loader: unable to load check php_opcache: unable to load python module datadog_checks.php_opcache: unable to import module 'datadog_checks.php_opcache': No module named 'datadog_checks.php_opcache', unable to load python module php_opcache: unable to import module 'php_opcache': No module named 'php_opcache'; 
+2026-11-10 07:24:05 UTC | CORE | ERROR | (pkg/collector/scheduler.go:263 in getChecks) | Unable to load a check from instance of config 'php_apcu': Python Check Loader: unable to load check php_apcu: unable to load python module datadog_checks.php_apcu: unable to import module 'datadog_checks.php_apcu': No module named 'datadog_checks.php_apcu', unable to load python module php_apcu: unable to import module 'php_apcu': No module named 'php_apcu'; Core Check Loader: Check php_apcu not found in Catalog; 
+2026-11-10 07:24:06 UTC | CORE | INFO | (pkg/collector/scheduler/scheduler.go:100 in Enter) | Scheduling check apache:a88163a54c979f3a with an interval of 15s
+2026-11-10 07:24:06 UTC | CORE | INFO | (cmd/agent/subcommands/run/command.go:350 in func2) | Received signal 'terminated', shutting down...
+2026-11-10 07:24:06 UTC | CORE | INFO | (cmd/agent/subcommands/run/command.go:809 in stopAgent) | See ya!
+2026-11-10 07:24:06 UTC | SYS-PROBE | INFO | (cmd/system-probe/subcommands/run/command.go:283 in func1) | Received signal 'terminated', shutting down...
+2026-11-10 07:24:06 UTC | SYS-PROBE | INFO | (comp/core/workloadmeta/collectors/internal/remote/generic.go:190 in func1) | workloadmeta stream established successfully
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/core/workloadmeta/impl/store.go:128 in func3) | stopped workloadmeta store
+2026-11-10 07:24:06 UTC | SECURITY | INFO | (subcommands/start/command.go:257 in handleSignals) | Received signal 'terminated', shutting down...
+2026-11-10 07:24:06 UTC | SYS-PROBE | INFO | (pkg/security/telemetry/containers_running_telemetry_linux.go:52 in Run) | stopping Runtime Security Agent telemetry
+2026-11-10 07:24:06 UTC | CORE | INFO | (pkg/collector/corechecks/containerlifecycle/check.go:244 in sendFargateTaskEvent) | Send fargate task lifecycle event, task arn:arn:aws:ecs:ap-northeast-1:698074568921:task/ecnavi-sandbox01-cluster-01/****************************075c
+2026-11-10 07:24:06 UTC | CORE | INFO | (pkg/collector/corechecks/containerimage/check.go:157 in Run) | Shutting down long-running check "container_image"
+2026-11-10 07:24:06 UTC | SECURITY | INFO | (comp/core/workloadmeta/collectors/internal/remote/generic.go:190 in func1) | workloadmeta stream established successfully
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/api/api/apiimpl/server.go:44 in stopServer) | Stopped HTTP server 'CMD API Server'
+2026-11-10 07:24:06 UTC | CORE | INFO | (pkg/collector/corechecks/containerlifecycle/check.go:179 in Run) | Shutting down long-running check "container_lifecycle"
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/healthplatform/scheduler/impl/scheduler.go:84 in stop) | Stopping health platform scheduler
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/remote-config/rcservice/impl/rcservice.go:150 in func2) | remote config service stopped
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/healthplatform/egress/impl/egress.go:123 in stop) | Stopping health platform egress
+2026-11-10 07:24:06 UTC | CORE | INFO | (pkg/config/remote/service/service.go:274 in func1) | [Remote Config] Stopping Remote Config org status poller
+2026-11-10 07:24:06 UTC | CORE | INFO | (pkg/config/remote/service/service.go:729 in startWithAgentPollLoop) | [Remote Config] Stopping Remote Config configuration poller
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/core/remoteagentregistry/impl/registry.go:321 in func1) | Remote Agent registry stopped.
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/forwarder/defaultforwarder/impl/default_forwarder.go:445 in Stop) | stopping the Forwarder
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/forwarder/defaultforwarder/impl/domain_forwarder.go:330 in Stop) | domainForwarder stopped
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/forwarder/defaultforwarder/impl/default_forwarder.go:445 in Stop) | stopping the Forwarder
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/forwarder/defaultforwarder/impl/domain_forwarder.go:330 in Stop) | domainForwarder stopped
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/forwarder/defaultforwarder/impl/default_forwarder.go:445 in Stop) | stopping the Forwarder
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/forwarder/defaultforwarder/impl/domain_forwarder.go:330 in Stop) | domainForwarder stopped
+2026-11-10 07:24:06 UTC | CORE | INFO | (pkg/collector/runner/runner.go:235 in Stop) | Runner 1 is shutting down...
+2026-11-10 07:24:06 UTC | CORE | INFO | (pkg/collector/python/subprocesses.go:48 in TerminateRunningProcesses) | Canceling all running python subprocesses
+2026-11-10 07:24:06 UTC | CORE | INFO | (pkg/collector/runner/runner.go:265 in Stop) | Runner 1 shut down
+2026-11-10 07:24:06 UTC | SECURITY | INFO | (subcommands/start/command.go:372 in StopAgent) | See ya!
+2026-11-10 07:24:06 UTC | SECURITY | WARN | (comp/core/workloadmeta/collectors/internal/remote/generic.go:240 in Run) | error received from remote workloadmeta: rpc error: code = Unavailable desc = error reading from server: EOF
+2026-11-10 07:24:06 UTC | SECURITY | INFO | (comp/core/workloadmeta/collectors/internal/remote/generic.go:186 in func1) | unable to establish stream, will possibly retry: rpc error: code = Canceled desc = context canceled while waiting for connections to become ready
+2026-11-10 07:24:06 UTC | SECURITY | WARN | (comp/core/workloadmeta/collectors/internal/remote/generic.go:209 in Run) | error received trying to start stream: context canceled (last error: rpc error: code = Canceled desc = context canceled while waiting for connections to become ready)
+2026-11-10 07:24:06 UTC | SECURITY | INFO | (comp/core/workloadmeta/impl/store.go:128 in func3) | stopped workloadmeta store
+2026-11-10 07:24:06 UTC | SECURITY | INFO | (comp/core/agenttelemetry/impl/agenttelemetry.go:931 in stop) | Stopping agent telemetry
+2026-11-10 07:24:06 UTC | SECURITY | INFO | (comp/core/agenttelemetry/impl/agenttelemetry.go:950 in stop) | Agent telemetry is stopped
+2026-11-10 07:24:06 UTC | SECURITY | ERROR | (pkg/security/agent/agent.go:194 in startEventStreamListener) | error while connecting to the runtime security module: rpc error: code = Unavailable desc = connection error: desc = "transport: Error while dialing: dial unix /opt/datadog-agent/run/runtime-security.sock: connect: no such file or directory", please check that the runtime security module is enabled in the system-probe.yaml config file
+2026-11-10 07:24:06 UTC | CORE | INFO | (pkg/aggregator/aggregator.go:829 in run) | Stopping aggregator
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/forwarder/defaultforwarder/impl/default_forwarder.go:445 in Stop) | stopping the Forwarder
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/forwarder/defaultforwarder/impl/domain_forwarder.go:330 in Stop) | domainForwarder stopped
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/forwarder/defaultforwarder/impl/default_forwarder.go:445 in Stop) | stopping the Forwarder
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/forwarder/defaultforwarder/impl/domain_forwarder.go:330 in Stop) | domainForwarder stopped
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/core/agenttelemetry/impl/agenttelemetry.go:931 in stop) | Stopping agent telemetry
+2026-11-10 07:24:06 UTC | CORE | INFO | (comp/core/agenttelemetry/impl/agenttelemetry.go:950 in stop) | Agent telemetry is stopped
+2026-11-10 07:24:06 UTC | SYS-PROBE | INFO | (comp/forwarder/defaultforwarder/impl/default_forwarder.go:445 in Stop) | stopping the Forwarder
+2026-11-10 07:24:06 UTC | SYS-PROBE | WARN | (comp/core/workloadmeta/collectors/internal/remote/generic.go:240 in Run) | error received from remote workloadmeta: rpc error: code = Unavailable desc = error reading from server: EOF
+2026-11-10 07:24:06 UTC | SYS-PROBE | WARN | (comp/core/tagger/impl-remote/remote.go:558 in run) | error received from remote tagger: rpc error: code = Unavailable desc = error reading from server: EOF
+2026-11-10 07:24:06 UTC | SYS-PROBE | INFO | (comp/forwarder/defaultforwarder/impl/domain_forwarder.go:330 in Stop) | domainForwarder stopped
+2026-11-10 07:24:06 UTC | SYS-PROBE | INFO | (comp/core/workloadmeta/collectors/internal/remote/generic.go:186 in func1) | unable to establish stream, will possibly retry: rpc error: code = Unavailable desc = connection error: desc = "transport: Error while dialing: dial tcp :5001: connect: connection refused"
+2026-11-10 07:24:06 UTC | SYS-PROBE | INFO | (comp/core/tagger/impl-remote/remote.go:291 in stop) | remote tagger stopped successfully
+2026-11-10 07:24:06 UTC | SYS-PROBE | WARN | (comp/core/workloadmeta/collectors/internal/remote/generic.go:209 in Run) | error received trying to start stream: context canceled (last error: rpc error: code = Unavailable desc = connection error: desc = "transport: Error while dialing: dial tcp :5001: connect: connection refused")
+2026-11-10 07:24:06 UTC | SYS-PROBE | INFO | (comp/core/workloadmeta/impl/store.go:128 in func3) | stopped workloadmeta store
+2026-11-10 07:24:06 UTC | SYS-PROBE | INFO | (comp/core/agenttelemetry/impl/agenttelemetry.go:931 in stop) | Stopping agent telemetry
+2026-11-10 07:24:06 UTC | SYS-PROBE | INFO | (comp/core/agenttelemetry/impl/agenttelemetry.go:950 in stop) | Agent telemetry is stopped
+trace-agent exited with code 256, signal 15, restarting in 2 seconds
+system-probe exited with code 0, disabling
+security-agent exited with code 0, disabling
+2026-11-10 07:24:07 UTC | CORE | INFO | (comp/healthplatform/store/impl/store.go:340 in stop) | Stopping health platform component
+AGENT EXITED WITH CODE 0, SIGNAL 0, KILLING CONTAINER
+[cont-finish.d] executing container finish scripts...
+[cont-finish.d] done.
+[s6-finish] waiting for services.
+[s6-finish] sending all processes the TERM signal.
+[s6-finish] sending all processes the KILL signal and exiting.

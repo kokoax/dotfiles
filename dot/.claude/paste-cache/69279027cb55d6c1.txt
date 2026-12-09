@@ -1,0 +1,24 @@
+2026年11月10日 16:14
+2026-11-10 07:14:11 UTC | CORE | ERROR | (pkg/collector/aggregator/aggregator.go:41 in SubmitMetric) | Error submitting metric to the Sender: demultiplexer is stopped
+datadog-agent
+2026年11月10日 16:14
+2026-11-10 07:14:11 UTC | CORE | ERROR | (pkg/collector/python/check.go:374 in Configure) | failed to retrieve a sender for check fluentd:832d5c4df825ee65: demultiplexer is stopped
+datadog-agent
+2026年11月10日 16:14
+2026-11-10 07:14:07 UTC | SYS-PROBE | ERROR | (pkg/config/remote/client/client.go:479 in pollLoop) | could not update remote-config state:rpc error: code = Unavailable desc = error reading from server: EOF; consecutive failures:1
+datadog-agent
+2026年11月10日 16:13
+2026-11-10 07:13:57 UTC | SYS-PROBE | ERROR | (pkg/security/common/account_id.go:67 in func1) | failed to query account id: could not detect cloud provider account ID: unable to fetch EC2 API to get identity: Get "http://169.254.169.254/latest/dynamic/instance-identity/document/": dial tcp 169.254.169.254:80: connect: invalid argument
+datadog-agent
+2026年11月10日 16:13
+2026-11-10 07:13:52 UTC | SECURITY | ERROR | (pkg/security/agent/agent.go:194 in startEventStreamListener) | error while connecting to the runtime security module: rpc error: code = Unavailable desc = connection error: desc = "transport: Error while dialing: dial unix /opt/datadog-agent/run/runtime-security.sock: connect: no such file or directory", please check that the runtime security module is enabled in the system-probe.yaml config file
+datadog-agent
+2026年11月10日 16:13
+2026-11-10 07:13:50 UTC | SECURITY | ERROR | (pkg/security/agent/agent.go:194 in startEventStreamListener) | error while connecting to the runtime security module: rpc error: code = Unavailable desc = connection error: desc = "transport: Error while dialing: dial unix /opt/datadog-agent/run/runtime-security.sock: connect: no such file or directory", please check that the runtime security module is enabled in the system-probe.yaml config file
+datadog-agent
+2026年11月10日 16:13
+2026-11-10 07:13:48 UTC | CORE | ERROR | (pkg/config/remote/client/client.go:463 in pollLoop) | retrying the first update of remote-config state (rpc error: code = Unavailable desc = connection error: desc = "transport: Error while dialing: dial tcp 127.0.0.1:5001: connect: connection refused"), consecutive failures: 5
+datadog-agent
+2026年11月10日 16:13
+2026-11-10 07:13:45 UTC | CORE | WARN | (comp/dataplane/preflightmode/impl/report.go:225 in report) | Agent Data Plane preflight mode observed ERROR from agent_data_plane (bin/agent-data-plane/src/main.rs:201): A non-empty hostname must be configured (`hostname`) when running in standalone mode.
+datadog-agent

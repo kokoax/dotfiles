@@ -1,0 +1,63 @@
+$ cm find lib/goroli/admin/faqs/faq_frequently_unlisted_finder.rb --sandbox --model=gemini-3.8-flash-cyber # --yes                                                                                                                                                    (master)
+🔍 Discovering files in /Users/y_tokoi/.ghq/src/github.com/cross-marketing-group/goroli/lib/goroli/admin/faqs/faq_frequently_unlisted_finder.rb...
+🎯 Scoping scan to 1 provided file(s), with their 1-hop callers and callees as context:
+     • faq_frequently_unlisted_finder.rb
+⚠️ Impact expansion truncated (380 candidate files identified, capped at 10).
+   Related files (context only, not audited): 10 file(s)
+     • faq_relation_creator.rb (Tier 1: same package caller of 'Goroli')
+     • faq_relation_remover.rb (Tier 1: same package caller of 'Goroli')
+     • unlinked_faq_finder.rb (Tier 1: same package caller of 'Goroli')
+     • cleaner.rb (Tier 2: sibling module caller of 'Goroli')
+     • features_controller.rb (Tier 3: calls modified symbol 'Goroli')
+     • s3_files_controller.rb (Tier 3: calls modified symbol 'Goroli')
+     • shops_controller.rb (Tier 3: calls modified symbol 'Goroli')
+     • ad_configs_controller.rb (Tier 3: calls modified symbol 'Goroli')
+     • ads_controller.rb (Tier 3: calls modified symbol 'Goroli')
+     • cam_url_generators_controller.rb (Tier 3: calls modified symbol 'Goroli')
+   To audit the whole directory, run: cm find lib/goroli/admin/faqs
+   Scoped target files: 1 (related files given as context: 10)
+
+════════════════════════════════════════════════════════════
+🔍 Deep Scan: Concurrent File-by-File Vulnerability Audit...
+════════════════════════════════════════════════════════════
+🔍 Deep Scan Sifter: 1 total files discovered
+   Tier 1 Sifter: 1 candidate files in 1 batches to scan with 1 workers
+2026-11-25T07:51:45Z [INFO]  🔧 [Step 1] grep_search → pattern="matches_by" path=…/cross-marketing-group/goroli/app
+2026-11-25T07:51:47Z [INFO]     ✅ Tool completed: grep_search (took 1.742s)
+2026-11-25T07:51:52Z [INFO]     📤 Result submitted (submit 5.822s)
+2026-11-25T07:51:56Z [INFO]  🔧 [Step 2] grep_search → pattern="FaqFrequentlyUnlistedFinder" path=…/cross-marketing-group/goroli/app
+2026-11-25T07:51:56Z [INFO]     ✅ Tool completed: grep_search (took 197ms)
+2026-11-25T07:52:02Z [INFO]     📤 Result submitted (submit 5.329s)
+2026-11-25T07:52:06Z [INFO]  🔧 [Step 3] read_file → …/admin/cms/faq_frequentlies_controller.rb
+2026-11-25T07:52:06Z [INFO]     ✅ Tool completed: read_file (took 2ms)
+2026-11-25T07:52:11Z [INFO]     📤 Result submitted (submit 5.077s)
+2026-11-25T07:52:15Z [INFO]  🔧 [Step 4] grep_search → pattern="sort_by_" path=…/goroli/app/models
+2026-11-25T07:52:15Z [INFO]     ✅ Tool completed: grep_search (took 36ms)
+2026-11-25T07:52:21Z [INFO]     📤 Result submitted (submit 5.602s)
+2026-11-25T07:52:27Z [INFO]  ✅ Completed 4 tool steps in 49s | Tokens: 38k in / 164 out / 40k total
+
+🔒 Sandbox violations detected during session:
+Sandbox: cm(28512) deny(1) file-read-data /Users/y_tokoi/.codemender/config.yaml
+Sandbox: cm(28512) deny(1) file-read-data /Users/y_tokoi/.config/codemender/models_cache.json
+Sandbox: cm(28512) deny(1) file-read-data /Users/y_tokoi/.codemender/config.yaml
+Sandbox: sw_vers(28513) deny(1) file-read-data /Users/y_tokoi/Library/Preferences/ByHost/.GlobalPreferences.8DA7EB9D-F54F-5FA1-AF9A-1369B519A04A.plist
+Sandbox: sw_vers(28513) deny(1) file-read-data /Users/y_tokoi/Library/Preferences/.GlobalPreferences.plist
+Sandbox: sw_vers(28513) deny(1) file-read-data /Users/y_tokoi/Library/Preferences/.GlobalPreferences_m.plist
+Sandbox: cm(28512) deny(1) file-read-data /Users/y_tokoi/.codemender/config.yaml
+1 duplicate report for Sandbox: cm(28512) deny(1) file-read-data /Users/y_tokoi/.codemender/config.yaml
+Sandbox: cm(28512) deny(1) network-outbound /private/var/run/mDNSResponder
+1 duplicate report for Sandbox: cm(28512) deny(1) network-outbound /private/var/run/mDNSResponder
+Sandbox: cm(28512) deny(1) network-outbound /private/var/run/mDNSResponder
+Sandbox: cm(28512) deny(1) network-outbound /private/var/run/mDNSResponder
+Sandbox: cm(28512) deny(1) network-outbound /private/var/run/mDNSResponder
+4 duplicate reports for Sandbox: cm(28512) deny(1) network-outbound /private/var/run/mDNSResponder
+Sandbox: cm(28512) deny(1) network-outbound /private/var/run/mDNSResponder
+
+[1/1 batches] ✅ lib/goroli/admin/faqs/faq_frequently_unlisted_finder.rb (50s) | 40.4k tok - 0 vulnerabilities
+────────────────────────────────────────────────────────────
+📊 Deep Scan Sifter Complete: 1 files in 1 batches (0 pruned at Tier 0, 1 succeeded, 0 failed) in 53s
+   Session: ChBlMTVjMDNjNGY0OTk1NGJhEAgaAjI5KgRtYWlu
+   Total tokens consumed: 40.4k (in: 38.3k, cached: 11.8k, out: 164, thinking: 1.9k)
+
+✅ No vulnerabilities found!
+2026-11-25T07:52:29Z [INFO]  📄 Session log: /Users/y_tokoi/.codemender/logs/20261125T075134Z_ChBlMTVjMDNjNGY0OTk1NGJhEAgaAjI5KgRtYWlu.log

@@ -4,6 +4,7 @@ Plug 'tomasr/molokai'
 Plug 'nanotech/jellybeans.vim'
 Plug 'w0ng/vim-hybrid'
 Plug 'morhetz/gruvbox'
+Plug 'rebelot/kanagawa.nvim'
 
 " Status bar to graphical
 Plug 'itchyny/lightline.vim'
@@ -27,3 +28,6 @@ let g:brightest_enable = 1
 let g:brightest#highlight = {
       \   "group" : "BrightestUnderline"
       \}
+
+" Plug 'nvim-treesitter/nvim-treesitter'
+" require('nvim-treesitter').install { 'jsonnet' }

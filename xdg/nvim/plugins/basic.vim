@@ -54,9 +54,10 @@ if has( 'mac' )
   " colorscheme molokai
   colorscheme jellybeans
   " colorscheme gruvbox
+  " vim.cmd("colorscheme kanagawa")
 elseif has( 'unix' )
   "colorscheme hybrid
   "colorscheme molokai
-  colorscheme jellybeans
+  " colorscheme jellybeans
   " colorscheme gruvbox
 endif

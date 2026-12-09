@@ -1,0 +1,30 @@
+[17:31:07] dbmaster@172.18.39.165 # rp-mysql-inst1-mstr.rp01.researchpanel.voyage:3306 (research)> SHOW VARIABLES LIKE 'log_bin%';
++---------------------------------+-------------------------------------------------+
+| Variable_name                   | Value                                           |
++---------------------------------+-------------------------------------------------+
+| log_bin                         | ON                                              |
+| log_bin_basename                | /rdsdbdata/log/binlog/mysql-bin-changelog       |
+| log_bin_index                   | /rdsdbdata/log/binlog/mysql-bin-changelog.index |
+| log_bin_trust_function_creators | OFF                                             |
++---------------------------------+-------------------------------------------------+
+4 rows in set (0.00 sec)
+
+[17:31:24] dbmaster@172.18.39.165 # rp-mysql-inst1-mstr.rp01.researchpanel.voyage:3306 (research)> SHOW VARIABLES LIKE 'binlog_format';
++---------------+-------+
+| Variable_name | Value |
++---------------+-------+
+| binlog_format | ROW   |
++---------------+-------+
+1 row in set (0.00 sec)
+
+[17:32:15] dbmaster@172.18.39.165 # rp-mysql-inst1-mstr.rp01.researchpanel.voyage:3306 (research)> CALL mysql.rds_show_configuration;
++------------------------+-------+-----------------------------------------------------------------------------------------------------------+
+| name                   | value | description                                                                                               |
++------------------------+-------+-----------------------------------------------------------------------------------------------------------+
+| binlog retention hours | NULL  | binlog retention hours specifies the duration in hours before binary logs are automatically deleted.      |
+| source delay           | 0     | source delay specifies replication delay in seconds between current instance and its master.              |
+| target delay           | 0     | target delay specifies replication delay in seconds between current instance and its future read-replica. |
++------------------------+-------+-----------------------------------------------------------------------------------------------------------+
+3 rows in set (0.00 sec)
+
+Query OK, 0 rows affected (0.00 sec)

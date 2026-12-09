@@ -1,0 +1,36 @@
+{
+  "state": "working",
+  "detail": "SQLファイルをmysqlコンテナに非対話モードで流し込む",
+  "tempo": "idle",
+  "inFlight": {
+    "tasks": 0,
+    "queued": 0,
+    "kinds": [],
+    "drainableMonitors": 0
+  },
+  "tokens": 119132,
+  "output": null,
+  "children": null,
+  "linkScanOffset": 230674,
+  "linkScanPath": "/Users/y_tokoi/.claude/projects/-Users-y-tokoi--ghq-src-github-com-cross-marketing-group-orsay/54b39bcc-c43f-44ad-9696-55e0e0965d7e.jsonl",
+  "template": "bg",
+  "respawnFlags": [
+    "--permission-mode",
+    "default"
+  ],
+  "bgIsolation": "none",
+  "providerEnv": {},
+  "interactiveLineage": true,
+  "intent": "------------------------\nLATEST DETECTED DEADLOCK\n------------------------\n2026-08-31 04:04:11 23083127088896\n*** (1) TRANSACTION:\nTRANSACTION 416492955, ACTIVE 3 sec inserting\nmysql tables in use 1, ",
+  "name": "Claudeのアカウントプラン確認",
+  "nameSource": "auto",
+  "sessionId": "87bdb586-ef92-4b27-98e6-464a446c3cfc",
+  "resumeSessionId": "54b39bcc-c43f-44ad-9696-55e0e0965d7e",
+  "daemonShort": "87bdb586",
+  "cliVersion": "2.1.236",
+  "cwd": "/Users/y_tokoi/.ghq/src/github.com/cross-marketing-group/orsay",
+  "createdAt": "2026-09-02T09:41:01.414Z",
+  "updatedAt": "2026-09-17T04:43:55.627Z",
+  "firstTerminalAt": "2026-09-03T04:05:48.302Z",
+  "backend": "daemon"
+}

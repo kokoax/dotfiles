@@ -104,10 +104,11 @@ setopt interactivecomments
 
 # GoEnv
 [[ -s "$HOME/.gvm/scripts/gvm" ]] && source $HOME/.gvm/scripts/gvm
-export PATH=$HOME/.ghq/bin:$GOPATH/bin:$PATH
 export GOPATH=$HOME/.ghq
 export GOMODCACHE=$HOME/.ghq/cache
-export gowork=$GOPATH/src/github.com/kokoax
+export GOBIN=$GOPATH/bin
+export PATH=$HOME/.ghq/bin:$GOPATH/bin:$GOBIN:$PATH
+# export gowork=$GOPATH/src/github.com/kokoax
 
 # export NVM_DIR="$HOME/.config"
 # [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
@@ -186,3 +187,6 @@ export PATH="${PATH}:${HOME}/Library/Android/sdk/emulator"
 export PATH="${PATH}:${HOME}/Library/Android/sdk/platform-tools"
 
 [ -z "$TMUX" ] && tmux -u
+
+# codemender-handson PATH
+export PATH="/Users/y_tokoi/bin:$PATH"
