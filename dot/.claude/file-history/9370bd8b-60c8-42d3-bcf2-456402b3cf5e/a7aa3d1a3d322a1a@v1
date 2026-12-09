@@ -1,9 +1,0 @@
-// ecspresso run (DB マイグレーションなどの単発実行) 用のタスク定義
-// 中身は admin サービスのタスク定義と同じで、ファミリーだけ分ける。
-// 同じファミリーに登録すると、ecspresso rollback の切り戻し先 (1 つ前のリビジョン) が単発実行用のリビジョンになってしまうため。
-local must_env = std.native('must_env');
-local stack_base_name = must_env('STACK_BASE_NAME');
-
-(import 'ecs-task-def.jsonnet') + {
-  family: '%s-digico-admin-run' % stack_base_name,
-}
